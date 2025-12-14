@@ -2,7 +2,7 @@
 
 In place of a final exam, people will speak to the class about their social context books. Be prepared to talk for five minutes. After the presentations, we will discuss recurring themes.
 
-I will bring snacks and a dog.
+I will bring snacks.
 
 If you need any slides, please put them in [this folder](https://drive.google.com/drive/folders/1H6gN0sY36qqCwreA_wTZRMX7ZfJd3Hz-?usp=drive_link). Use your name in the filename so it will be easy to find during the presentations.
 
