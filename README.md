@@ -1,5 +1,5 @@
  # CS 369 AI & Machine Learning
-Fall 2025
+Spring 2027
 
 **Instructor**: [Peter Drake](https://sites.google.com/a/lclark.edu/drake/home)  
 **Teaching assistant**: [Ishan Abraham](mailto:ishanabraham@lclark.edu)  
