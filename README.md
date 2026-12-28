@@ -22,9 +22,9 @@ In-Class Code
 [Pythonorama](https://github.com/alainkaegi/pythonorama/blob/main/README.md)
 
 ## Collaborative Documents
-[Ripped From Today's Headlines](https://docs.google.com/spreadsheets/d/14O6o5iE4JBWry8kl5O2hcp1EOm4DjLlLjagIs2C-CCw/edit?usp=sharing)  
-[Social Context Books](https://docs.google.com/spreadsheets/d/1r3B2jbbaaml8tAtgwQx4qP-1F_PaLW5806LzUGphZVM/edit?usp=sharing)
-Glossary
+[Ripped From Today's Headlines](https://docs.google.com/spreadsheets/d/1nfBng7xuVYVJDAzSaKQVMySsIopSzOz5H9ckIsL72uM/edit?usp=sharing)  
+[Social Context Books](https://docs.google.com/spreadsheets/d/1Cgxqw0XJxpeFFLWSu0bjpc2oSMM0n0G5zwqtsmcW3bA/edit?usp=sharing)  
+[Glossary](https://docs.google.com/document/d/1-xAXwrrrZ_mG4-1CTO3WT9KiuzPaOVLl7LdUxj1S_Tg/edit?usp=sharing)
 
 ## Overview
 This course examines the philosophical, theoretical, and practical issues involved in the design of thinking machines. We will explore techniques used to get computers to solve problems that once were (and in some cases still are) thought to be strictly in the domain of human intelligence. The bulk of the course will focus on machine learning: building systems that can be trained from data rather than explicitly programmed.
