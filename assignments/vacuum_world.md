@@ -32,9 +32,9 @@ Provide a function `reflex_agent`, which takes a boolean percept as an argument.
 ## Random Agent
 The random agent also has no memory, but can act randomly. Surprisingly, this can be more effective than the reflex agent.
 
-You will want to import the `random` package at the beginning of your file and use methods like `random.choice`. For example, given the definition of `directions` above, `random.choice(directions)` returns a random element of that list.
+You will want to import the `random` package at the beginning of your file and use methods like `random.choice`. For example, if you define `directions = ['north', 'east', 'south', 'west']`, `random.choice(directions)` returns a random element of that list.
 
-This function should be called `random_agent`
+This function should be called `random_agent`.
 
 ## State Agent
 The state agent is allowed to remember what it has seen and done in the past. This allows it to perform even better than the random agent.
@@ -67,7 +67,10 @@ and:
 
 `print(many_runs(20, 50000, 10, state_agent, state_agent_reset))`
 
-My solution got average losses of around 19 000 000 for the reflex agent, 630 000 for the random agent, and 380 000 for the state agent. Maybe you can do even better!
+My solution got average losses of very roughly 19 000 000 for the reflex agent, 600 000 for the random agent, and 360 000 for the state agent. Maybe you can do even better!
+
+# Optional Challenge Problem
+Have an average loss in the top 10% of the class.
 
 # What to Hand in
 Hand in your file `vacuum_agents.py` that contains your function definitions and any global variable definitions.
